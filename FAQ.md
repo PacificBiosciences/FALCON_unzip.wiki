@@ -10,3 +10,4 @@ wget --user=pacbio --password='SMRTlink1' ftp://ftp2.pacificbiosciences.com/smrt
 See [issue #11](../issues/11).
 
 ----
+Note: The ftp link contains no files (but it is possible to login). Please update!
