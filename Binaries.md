@@ -6,6 +6,14 @@ To ease installation of the many tools and libraries, we distribute binaries tha
 
 A tarball will be available on our "cloud" servers. Soon. (July 2017)
 
+### Which binary do I need?
+
+That depends on your **python2.7** Unicode size.
+
+    python2.7 -c 'import sysconfig,pprint; pprint.pprint(sysconfig.get_config_vars()["Py_UNICODE_SIZE"])'
+
+(We do not support **python3**.)
+
 ## Installing prebuilt binaries
 
 After downloading a tarball, you will simply untar into a Python distribution. You have 3 choices:
