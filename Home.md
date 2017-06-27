@@ -1,6 +1,8 @@
 Welcome to the FALCON_unzip wiki!
 =================================
 
+**Prebuilt binaries available soon!**: [[Binaries]]
+
 ## FALCON_unzip
 
 FALCON-Unzip contains the modules that works with FALCON ( https://github.com/PacificBiosciences/FALCON,  https://github.com/PacificBiosciences/FALCON-integrate) for full diploid assembly (representing haplotype specific contigs as "haplotigs" as assembly output). A manuscript is deposited in BioRxiv (http://biorxiv.org/content/early/2016/06/03/056887) for our evaluation and showing the application of the algorithms and the software on multiple diploid genomes. You can find more information here: https://github.com/PacificBiosciences/FALCON/wiki/FALCON-FALCON-Unzip-%22For-Phased-Diploid-Genome-Assembly-with-Single-Molecule-Real-Time-Sequencing%22
@@ -21,11 +23,9 @@ For "quivering" the draft haplotigs, you will need PacBio SMRTanalysis Software 
 ```
 samtools
 pbalign
-makePbi
 variantCaller
 ```
 
 You will also need extra a python package `pysam`.
 
--
-J.C. Nov, 2016
+- J.C. Nov, 2016
