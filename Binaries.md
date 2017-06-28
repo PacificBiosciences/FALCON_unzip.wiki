@@ -10,8 +10,9 @@ Example:
 
 * https://downloads.pacbcloud.com/public/falcon/falcon-2017.06.28-18.01-py2.7-ucs2.tar.gz
 
-    curl -O https://downloads.pacbcloud.com/public/falcon/falcon-2017.06.28-18.01-py2.7-ucs4.tar.gz
-
+```
+curl -O https://downloads.pacbcloud.com/public/falcon/falcon-2017.06.28-18.01-py2.7-ucs4.tar.gz
+```
 ### Which binary do I need?
 
 That depends on your **python2.7** Unicode size. Almost certainly, you want "ucs4", but you can check this way:
