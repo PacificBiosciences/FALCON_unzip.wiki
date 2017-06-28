@@ -6,13 +6,21 @@ To ease installation of the many tools and libraries, we distribute binaries tha
 
 A tarball will be available on our "cloud" servers. Soon. (July 2017)
 
+Example:
+
+* https://downloads.pacbcloud.com/public/falcon/falcon-2017.06.28-18.01-py2.7-ucs2.tar.gz
+
+    curl -O https://downloads.pacbcloud.com/public/falcon/falcon-2017.06.28-18.01-py2.7-ucs4.tar.gz
+
 ### Which binary do I need?
 
-That depends on your **python2.7** Unicode size.
+That depends on your **python2.7** Unicode size. Almost certainly, you want "ucs4", but you can check this way:
 
     python2.7 -c 'import sysconfig,pprint; pprint.pprint(sysconfig.get_config_vars()["Py_UNICODE_SIZE"])'
 
 (We do not support **python3**.)
+
+For more info: https://github.com/pypa/manylinux
 
 ## Installing prebuilt binaries
 
