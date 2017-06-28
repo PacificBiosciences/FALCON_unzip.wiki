@@ -4,11 +4,11 @@ To ease installation of the many tools and libraries, we distribute binaries tha
 
 ## Obtaining prebuilt binaries
 
-A tarball will be available on our "cloud" servers. Soon. (July 2017)
+Tarballs are available on our "cloud" servers: https://downloads.pacbcloud.com/public/falcon/
 
 Example:
 
-* https://downloads.pacbcloud.com/public/falcon/falcon-2017.06.28-18.01-py2.7-ucs2.tar.gz
+* https://downloads.pacbcloud.com/public/falcon/falcon-2017.06.28-18.01-py2.7-ucs4.tar.gz
 
 ```
 curl -O https://downloads.pacbcloud.com/public/falcon/falcon-2017.06.28-18.01-py2.7-ucs4.tar.gz
@@ -21,7 +21,7 @@ That depends on your **python2.7** Unicode size. Almost certainly, you want "ucs
 
 (We do not support **python3**.)
 
-For more info: https://github.com/pypa/manylinux
+For more info on the Python ABI version (and wheel naming conventions): https://github.com/pypa/manylinux
 
 ## Installing prebuilt binaries
 
@@ -31,7 +31,7 @@ After downloading a tarball, you will simply untar into a Python distribution. Y
 2. Python userbase
 3. Standard Python installation
 
-Let's call the root directory of you python installation `${PREFIX}` and the path to your tarball `${TARBALL}`.
+Let's call the root directory of your python installation `${PREFIX}` and the path to your tarball `${TARBALL}`.
 
 ### virtualenv
 
@@ -59,8 +59,10 @@ Typically, `/usr/local`
 
 ## Try it!
 
+    which samtools
     samtools --help
     pbalign --help
     variantCaller -h
-    python2.7 -c 'import pysam; print pysam'
     python2.7 -c 'import h5py; print h5py'
+    python2.7 -c 'import pysam; print pysam'
+    python2.7 -c 'import falcon_unzip; print falcon_unzip'
