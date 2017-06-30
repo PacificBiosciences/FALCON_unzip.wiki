@@ -39,13 +39,13 @@ We assume you know how to install, create, and activate a [virtualenv](http://py
 
     virtualenv ${PREFIX}
     source ${PREFIX}/bin/activate
-    tar xvzf ${TARBALL} ${PREFIX}
+    tar xvzf ${TARBALL} -C ${PREFIX}
     export LD_LIBRARY_PATH=${PREFIX}/lib:${LD_LIBRARY_PATH}
 
 ### userbase
 
     export PYTHONUSERBASE=${PREFIX}
-    tar xvzf ${TARBALL} ${PREFIX}
+    tar xvzf ${TARBALL} -C ${PREFIX}
     export LD_LIBRARY_PATH=${PREFIX}/lib:${LD_LIBRARY_PATH}
     export PATH=${PREFIX}/bin:${PATH}
 
@@ -53,7 +53,7 @@ We assume you know how to install, create, and activate a [virtualenv](http://py
 
 Typically, `/usr/local`
 
-    sudo tar xvzf ${TARBALL} ${PREFIX}
+    sudo tar xvzf ${TARBALL} -C ${PREFIX}
     export LD_LIBRARY_PATH=${PREFIX}/lib:${LD_LIBRARY_PATH}
     export PATH=${PREFIX}/bin:${PATH}
 
