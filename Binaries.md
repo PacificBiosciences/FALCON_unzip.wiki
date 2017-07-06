@@ -66,3 +66,7 @@ Typically, `/usr/local`
     python2.7 -c 'import h5py; print h5py'
     python2.7 -c 'import pysam; print pysam'
     python2.7 -c 'import falcon_unzip; print falcon_unzip'
+
+## One more thing: smrt_bin
+
+In the configuration-file for run_quiver (typically `fc_unzip.cfg`, shared with unzip), there is a setting under `[Unzip]` called `smrt_bin`. For now, you must set that to your PREFIX/bin directory.
