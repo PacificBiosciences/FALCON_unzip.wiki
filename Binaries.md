@@ -70,3 +70,10 @@ Typically, `/usr/local`
 ## One more thing: smrt_bin
 
 In the configuration-file for run_quiver (typically `fc_unzip.cfg`, shared with unzip), there is a setting under `[Unzip]` called `smrt_bin`. For now, you must set that to your PREFIX/bin directory.
+
+# Problems
+### Wrong HDF5 version
+This can happen if your Python (e.g. Anaconda) selects its own HDF5. You might be able to suppress the warning, but you might have other problems.
+* https://github.com/PacificBiosciences/FALCON_unzip/issues/83
+### Wrong GLIBC
+Use gcc/4.9.2 or later.
