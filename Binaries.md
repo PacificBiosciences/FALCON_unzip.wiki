@@ -8,10 +8,10 @@ Tarballs are available on our "cloud" servers: https://downloads.pacbcloud.com/p
 
 Example:
 
-* https://downloads.pacbcloud.com/public/falcon/falcon-2017.06.28-18.01-py2.7-ucs4.tar.gz
+* https://downloads.pacbcloud.com/public/falcon/ falcon-2017.10.27-11.33-py2.7-ucs4.tar.gz
 
 ```
-curl -O https://downloads.pacbcloud.com/public/falcon/falcon-2017.06.28-18.01-py2.7-ucs4.tar.gz
+curl -O https://downloads.pacbcloud.com/public/falcon/ falcon-2017.10.27-11.33-py2.7-ucs4.tar.gz
 ```
 ### Which binary do I need?
 
