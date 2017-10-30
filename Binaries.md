@@ -8,7 +8,7 @@ Tarballs are available on our "cloud" servers: https://downloads.pacbcloud.com/p
 
 Example:
 
-* https://downloads.pacbcloud.com/public/falcon/ falcon-2017.10.27-11.33-py2.7-ucs4.tar.gz
+* https://downloads.pacbcloud.com/public/falcon/falcon-2017.10.27-11.33-py2.7-ucs4.tar.gz -- OOPS! Bad. Removed.
 
 ```
 curl -O https://downloads.pacbcloud.com/public/falcon/ falcon-2017.10.27-11.33-py2.7-ucs4.tar.gz
@@ -67,9 +67,16 @@ Typically, `/usr/local`
     python2.7 -c 'import pysam; print pysam'
     python2.7 -c 'import falcon_unzip; print falcon_unzip'
 
+## External dependencies
+We require a few extra dependencies. You must install these yourself.
+
+* mummer-3.3+, for `nucmer` and `show-coords`.
+
 ## One more thing: smrt_bin
 
 In the configuration-file for run_quiver (typically `fc_unzip.cfg`, shared with unzip), there is a setting under `[Unzip]` called `smrt_bin`. For now, you must set that to your PREFIX/bin directory.
+
+(This will be unnecessary in future tarballs.)
 
 # Problems
 ### Wrong HDF5 version
