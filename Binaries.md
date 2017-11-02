@@ -11,7 +11,7 @@ Example:
 * https://downloads.pacbcloud.com/public/falcon/falcon-2017.10.27-11.33-py2.7-ucs4.tar.gz -- OOPS! Bad. Removed.
 
 ```
-curl -O https://downloads.pacbcloud.com/public/falcon/ falcon-2017.10.27-11.33-py2.7-ucs4.tar.gz
+curl -O https://downloads.pacbcloud.com/public/falcon/falcon-2017.11.02-16.04-py2.7-ucs4.tar.gz
 ```
 ### Which binary do I need?
 
