@@ -63,7 +63,6 @@ Typically, `/usr/local`
     samtools --help
     pbalign --help
     variantCaller -h
-    python2.7 -c 'import h5py; print h5py'
     python2.7 -c 'import pysam; print pysam'
     python2.7 -c 'import falcon_unzip; print falcon_unzip'
 
@@ -71,16 +70,19 @@ Typically, `/usr/local`
 We require a few extra dependencies. You must install these yourself.
 
 * mummer-3.3+, for `nucmer` and `show-coords`.
+* `samtools`
+* `minimap2`
 
-## One more thing: smrt_bin
+(We no longer require h5py.)
 
-In the configuration-file for run_quiver (typically `fc_unzip.cfg`, shared with unzip), there is a setting under `[Unzip]` called `smrt_bin`. For now, you must set that to your PREFIX/bin directory.
-
-(This will be unnecessary in future tarballs.)
+(smrt_bin is no longer needed. These should all be available in your `$PATH`.)
 
 # Problems
 ### Wrong HDF5 version
 This can happen if your Python (e.g. Anaconda) selects its own HDF5. You might be able to suppress the warning, but you might have other problems.
 * https://github.com/PacificBiosciences/FALCON_unzip/issues/83
+
+(Fortunately we are almost free of HDF5.)
+
 ### Wrong GLIBC
 Use gcc/4.9.2 or later.
