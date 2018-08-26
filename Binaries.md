@@ -8,7 +8,7 @@ Tarballs are available on our "cloud" servers: https://downloads.pacbcloud.com/p
 
 Example:
 
-* https://downloads.pacbcloud.com/public/falcon/falcon-2018.07.25-07.01-py2.7-ucs4.tar.gz
+* https://downloads.pacbcloud.com/public/falcon/falcon-2018.08.08-21.41-py2.7-ucs4-beta.tar.gz
 
 ```
 curl -O https://downloads.pacbcloud.com/public/falcon/falcon-...gz
