@@ -1,3 +1,5 @@
+# (update by @mhsieh) the following information is deprecated, please consider getting the resource from our bioconda project: https://github.com/PacificBiosciences/pbbioconda
+
 ----
 
 ### Where can I get SMRT Analysis v3?
